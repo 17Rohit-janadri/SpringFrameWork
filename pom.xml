@@ -93,7 +93,7 @@
                 <archive>
                     <manifest>
                         <mainClass>
-                            com.shanInfotech.springFrameworkDbConnect.Main
+                            Com.shaninfotech.springframeWorkApp.ScopeMainApp
                         </mainClass>
                     </manifest>
                 </archive>
