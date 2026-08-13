@@ -5,16 +5,17 @@ import java.math.BigDecimal;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 import Com.shaninfotech.springframeWorkApp.beanLifecycleScope.Customer;
+import Com.shaninfotech.springframeWorkApp.beanLifecycleScope.PaymentConfig;
 import Com.shaninfotech.springframeWorkApp.beanLifecycleScope.PaymentGateWayService;
 import Com.shaninfotech.springframeWorkApp.beanLifecycleScope.PaymentTransaction;
-import Com.shaninfotech.springframeWorkApp.beanScope.ScopeConfig;
+
 
 public class ScopeMainApp {
 
 	public static void main(String[] args) {
 
 		System.out.println("==== Starting spring container=====");
-		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ScopeConfig.class);
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(PaymentConfig.class);
 
 		System.out.println("\n===== SINGLETON scope: same instance every time =====");
 
